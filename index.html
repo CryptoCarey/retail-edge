@@ -1,143 +1,181 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Retail Edge home</title>
-<meta name="description" content="Retail Edge PLT is a principal-led retail and leasing advisory in Kuala Lumpur, advising landlords and retail brands across Malaysia and ASEAN.">
+<title>Retail Edge | Retail consultancy, Kuala Lumpur</title>
+<meta name="description" content="Retail Edge is an independent retail consultancy in Kuala Lumpur advising developers, shopping centre owners and retail brands across Malaysia and Southeast Asia.">
 <link rel="icon" href="assets/logo-retailedge.png">
 <link rel="stylesheet" href="css/colors_and_type.css">
 <link rel="stylesheet" href="css/site.css">
-<style>
-body{margin:0}
-a{color:#1f5fbf}a:hover{color:#0f3a7a}
-@keyframes reRise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
-.re-home-bar{transform-origin:bottom;animation:reRise 760ms cubic-bezier(0.2,0,0,1) both}
-.re-home-bar.d2{animation-delay:120ms}
-.re-home-bar.d3{animation-delay:240ms}
-.re-home-bar.d4{animation-delay:360ms}
-@media (prefers-reduced-motion: reduce){.re-home-bar{animation:none}}
-
-/* Static site additions */
-.re-toggle button{font-family:var(--font-display);font-size:14px;font-weight:600;padding:12px 20px;min-height:44px;border:0;border-radius:999px;cursor:pointer;background:transparent;color:var(--fg-3)}
-.re-toggle button[aria-pressed="true"]{background:#fff;color:var(--fg-1);box-shadow:var(--shadow-2)}
-[hidden]{display:none !important}
-
-.re-lang{display:flex;align-items:center;gap:6px;font-family:var(--font-display);font-size:13px;font-weight:600}
-.re-lang a,.re-lang strong{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;border:0;text-decoration:none}
-.re-lang a{color:var(--fg-3)}.re-lang a:hover{color:var(--fg-1)}
-.re-lang strong{color:var(--fg-1)}
-.re-lang .sep{color:var(--border-2)}
-</style>
+<link rel="stylesheet" href="css/re-site.css">
 <link rel="alternate" hreflang="en" href="index.html">
 <link rel="alternate" hreflang="zh-Hans" href="zh/index.html">
 </head>
-<body>
-<div style="width: 100%; min-height: 100%; background: #eef1f8; font-family: var(--font-body); color: var(--fg-1);">
-<header style="position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--border-1);">
-<div class="re-nav-inner" style="flex-wrap: wrap;">
-<a href="index.html" class="re-nav-logo">
-<img src="assets/logo-retailedge.png" alt="Retail Edge home" style="width: 52px; height: 52px; border-radius: 8px;">
-<span class="re-nav-wordmark" style="font-size: 24px;"><span class="r">retail</span><span class="e">edge</span></span>
+<body class="lang-en">
+<a class="re-skip" href="#main">Skip to content</a>
+<header class="re-top">
+<div class="re-top-inner">
+<a href="index.html" class="re-nav-logo" aria-label="Retail Edge home">
+<img src="assets/logo-retailedge.png" alt="" width="48" height="48">
+<span class="re-nav-wordmark"><span class="r">retail</span><span class="e">edge</span></span>
 </a>
-<nav class="re-nav-links" aria-label="Main">
-<a href="landlords.html">Landlords</a>
-<a href="brands.html">Brands</a>
-<a href="principal.html">The principals</a>
-<a href="engage.html">How we engage</a>
+<nav class="re-mainnav" id="mainnav" aria-label="Main">
+<a href="about.html">About Us</a>
+<a href="landlords.html">For Landlords</a>
+<a href="brands.html">For Brands</a>
+<a href="insights.html">Insights</a>
+<a href="contact.html" class="re-btn re-btn-primary re-btn-sm">Contact</a>
 </nav>
-<a href="contact.html" class="re-btn re-btn-primary re-btn-sm">Let's talk <span class="re-arr">→</span></a>
 <div class="re-lang" role="group" aria-label="Language"><strong aria-current="true">ENG</strong><span class="sep" aria-hidden="true">|</span><a href="zh/index.html" lang="zh-Hans" hreflang="zh-Hans">中文</a></div>
+<button type="button" class="re-menu-btn" aria-expanded="false" aria-controls="mainnav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><span>Menu</span></button>
 </div>
 </header>
-
-<div class="re-hero-wrap" id="top">
-<section class="re-hero" style="padding-top: 88px;">
-<div class="re-hero-inner">
-<div class="re-eyebrow" style="color: var(--re-blue-700);">Retail Edge PLT  ·  Kuala Lumpur</div>
-
-<div class="re-toggle" style="display: inline-flex; gap: 4px; padding: 4px; margin-top: 24px; background: var(--re-surface-3); border-radius: 999px;" role="group" aria-label="Show advice for">
-<button type="button" data-aud="landlord" aria-pressed="true">I'm a landlord</button>
-<button type="button" data-aud="brand" aria-pressed="false">I'm a brand</button>
-</div>
-
-<div data-panel="landlord">
-<h1 class="re-hero-title">Leasing strategy from operators who've <span class="re-u">run the shops</span>.</h1>
-<p class="re-hero-sub">Principal-led advisory for malls and retail assets in Malaysia and ASEAN. Tenant mix, anchors, repositioning and feasibility, led by a former General Manager of Suria KLCC.</p>
-<div class="re-hero-cta">
-<a href="contact.html" class="re-btn re-btn-primary">Request a briefing <span class="re-arr">→</span></a>
-<a href="landlords.html" class="re-btn re-btn-ghost" style="color: var(--re-blue-700);">Landlord services</a>
+<main id="main">
+<section class="re-home-hero">
+<div class="re-container re-home-hero-grid">
+<div class="re-home-hero-text">
+<p class="re-eyebrow">Retail Edge PLT  ·  Kuala Lumpur</p>
+<h1 class="re-title">Retail expertise from both sides of the lease.</h1>
+<p class="re-lede">Retail Edge is an independent retail consultancy based in Kuala Lumpur. We advise developers, shopping centre owners and retail brands across Malaysia and Southeast Asia.</p>
+<p class="re-lede">Lloyd Parker, former General Manager of Suria KLCC, and Paul Gibbons, former Managing Director of Sports Direct Malaysia, lead our advisory work. Together, they help clients decide what to build, which tenants to approach and where to open their next store.</p>
+<div class="re-cta-row">
+<a href="about.html" class="re-btn re-btn-primary">Meet our principals <span class="re-arr" aria-hidden="true">→</span></a>
+<a href="contact.html" class="re-btn re-btn-ghost">Discuss your project</a>
 </div>
 </div>
-<div data-panel="brand" hidden>
-<h1 class="re-hero-title">Expansion advice from operators who know <span class="re-u">how landlords think</span>.</h1>
-<p class="re-hero-sub">Principal-led advisory for brands entering or scaling in Malaysia and ASEAN. Market entry, site selection and lease negotiation, from advisors who also work for landlords.</p>
-<div class="re-hero-cta">
-<a href="contact.html" class="re-btn re-btn-primary">Request a briefing <span class="re-arr">→</span></a>
-<a href="brands.html" class="re-btn re-btn-ghost" style="color: var(--re-blue-700);">Brand services</a>
+<div class="re-home-hero-media">
+<img src="assets/hero-atrium.jpg" alt="Multi-level atrium of a contemporary shopping centre with escalators and shopfronts" width="1680" height="945">
 </div>
-</div>
-
-<div class="re-hero-trio" style="color: var(--fg-3);">Boutique Retail Advisory<span>·</span>Principal-Led<span>·</span>Operator DNA</div>
-</div>
-<div class="re-hero-media">
-<img src="assets/hero-atrium.png" alt="" style="object-position: 38% 30%;">
-<div class="re-hero-media-scrim"></div>
 </div>
 </section>
-</div>
 
+<section class="re-section-light re-principals">
+<div class="re-container">
+<p class="re-eyebrow">Our principals</p>
+<h2 class="re-h2">Who you will work with</h2>
+<figure class="re-duo">
+<img src="assets/lloyd-and-paul.png" alt="Retail Edge principals Lloyd Parker (left) and Paul Gibbons (right)." width="1248" height="832">
+<figcaption class="re-duo-caps">
+<div class="re-duo-cap">
+<p class="re-duo-pos">Left</p>
+<p class="re-duo-name">Lloyd Parker</p>
+<p class="re-duo-role">Principal Consultant. Former General Manager, Suria KLCC</p>
+<a href="about.html#lloyd">Read Lloyd's profile <span class="re-arr" aria-hidden="true">→</span></a>
+</div>
+<div class="re-duo-cap">
+<p class="re-duo-pos">Right</p>
+<p class="re-duo-name">Paul Gibbons</p>
+<p class="re-duo-role">Principal Consultant. Former Managing Director, Sports Direct Malaysia</p>
+<a href="about.html#paul">Read Paul's profile <span class="re-arr" aria-hidden="true">→</span></a>
+</div>
+</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="re-section-tint">
+<div class="re-container">
+<p class="re-eyebrow">How we can help</p>
+<h2 class="re-h2">Choose the advice that fits your project</h2>
+<div class="re-grid-2">
+<a class="re-path" href="landlords.html">
+<img src="assets/mall-interior.jpg" alt="Shopping centre interior with walkways on several levels" width="816" height="300">
+<span class="re-path-body">
+<span class="re-path-title">Developers &amp; Landlords</span>
+<span class="re-path-text">Feasibility, anchor strategy, tenant mix, leasing and repositioning for new and existing shopping centres.</span>
+<span class="re-more">Services for landlords <span class="re-arr" aria-hidden="true">→</span></span>
+</span>
+</a>
+<a class="re-path" href="brands.html">
+<img src="assets/storefront.jpg" alt="Fashion shopfronts along an upper-level mall walkway" width="663" height="368">
+<span class="re-path-body">
+<span class="re-path-title">Retailers &amp; Brands</span>
+<span class="re-path-text">Market entry, site comparison, lease negotiations, local partners and store expansion in Malaysia.</span>
+<span class="re-more">Services for brands <span class="re-arr" aria-hidden="true">→</span></span>
+</span>
+</a>
+</div>
+</div>
+</section>
+
+<section class="re-section-light">
+<div class="re-container">
+<div class="re-head-row">
+<div>
+<p class="re-eyebrow">Insights</p>
+<h2 class="re-h2">Practical notes on retail decisions</h2>
+</div>
+<a class="re-btn re-btn-ghost" href="insights.html">All insights <span class="re-arr" aria-hidden="true">→</span></a>
+</div>
+<div class="re-grid-3">
+<a class="re-article-card" href="insights-first-store.html">
+<span class="re-tag">Illustrative scenario</span>
+<h3>Before opening your first store in Malaysia</h3>
+<p>A hypothetical RM2 million entry plan, and when a pilot store or pop-up makes more sense than a full launch.</p>
+<span class="re-more">Read the article <span class="re-arr" aria-hidden="true">→</span></span>
+</a>
+<a class="re-article-card" href="insights-location-value.html">
+<span class="re-tag">Illustrative scenario</span>
+<h3>Which location offers better value?</h3>
+<p>Two illustrative stores show why expected sales matter as much as the rent.</p>
+<span class="re-more">Read the article <span class="re-arr" aria-hidden="true">→</span></span>
+</a>
+<a class="re-article-card" href="insights-anchor-layout.html">
+<span class="re-tag">Illustrative scenario</span>
+<h3>How anchor requirements shape a mall design</h3>
+<p>An anchor's space, access and servicing needs affect the units around it. What a developer can test before committing to a layout.</p>
+<span class="re-more">Read the article <span class="re-arr" aria-hidden="true">→</span></span>
+</a>
+</div>
+</div>
+</section>
+<section class="re-band">
+<div class="re-container re-band-inner">
+<div>
+<h2 class="re-h2">Talk to Carey about your project.</h2>
+<p>Carey Wong is your first point of contact and will arrange a confidential conversation with Lloyd or Paul, depending on your project.</p>
+</div>
+<div class="re-band-actions">
+<a href="https://wa.me/60122580157" class="re-btn re-btn-primary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> WhatsApp Us</a>
+<a href="mailto:carey@retailedge.my" class="re-btn re-btn-onink">Email Carey</a>
+<a href="contact.html" class="re-btn re-btn-onink">Contact details <span class="re-arr" aria-hidden="true">→</span></a>
+</div>
+</div>
+</section>
+</main>
 <footer class="re-footer">
 <div class="re-container">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+<div class="re-foot-grid">
 <div class="re-footer-brand">
-<img src="assets/logo-retailedge.png" alt="Retail Edge" style="border-radius: 8px;">
-<div class="re-footer-tag">Boutique Retail Advisory  ·  Principal-Led  ·  Operator DNA</div>
+<img src="assets/logo-retailedge.png" alt="Retail Edge" width="72" height="72">
+<p class="re-footer-tag">Independent retail consultancy  ·  Kuala Lumpur</p>
 </div>
-<div class="re-footer-cols" style="display: block;">
-<div class="re-footer-h">Services</div>
-<a href="landlords.html">Landlord &amp; asset advisory</a>
-<a href="brands.html">Tenant representation</a>
-<a href="brands.html">Market entry</a>
-<a href="engage.html">Fractional leadership</a>
+<div class="re-foot-col">
+<p class="re-footer-h">Services</p>
+<a href="landlords.html">For Landlords</a>
+<a href="brands.html">For Brands</a>
+<a href="insights.html">Insights</a>
 </div>
-<div class="re-footer-cols" style="display: block;">
-<div class="re-footer-h">Firm</div>
+<div class="re-foot-col">
+<p class="re-footer-h">Firm</p>
 <a href="index.html">Home</a>
-<a href="principal.html">The principals</a>
-<a href="engage.html">How we engage</a>
+<a href="about.html">About Us</a>
 <a href="contact.html">Contact</a>
 </div>
-<div class="re-footer-cols" style="display: block;">
-<div class="re-footer-h">Office</div>
-<div class="re-footer-line">VO3-11-02, Designer Office</div>
-<div class="re-footer-line">Lingkaran SV, Sunway Velocity</div>
-<div class="re-footer-line">55100 Kuala Lumpur</div>
+<div class="re-foot-col">
+<p class="re-footer-h">Office</p>
+<p>VO3-11-02, Designer Office<br>Lingkaran SV, Sunway Velocity<br>55100 Kuala Lumpur</p>
 </div>
 </div>
 <div class="re-footer-rule"></div>
-<div class="re-footer-legal" style="flex-wrap: wrap; gap: 8px;">
+<div class="re-footer-legal">
 <span>© 2026 Retail Edge PLT  ·  LLP0043194-LGN</span>
 <span>Kuala Lumpur, Malaysia</span>
 </div>
 </div>
 </footer>
-
-<a href="https://wa.me/60122580157" aria-label="Chat with Retail Edge on WhatsApp" style="position: fixed; right: 24px; bottom: 24px; z-index: 30; display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; min-height: 52px; border-radius: 999px; background: var(--re-blue-700); color: #ffffff; font-family: var(--font-display); font-size: 15px; font-weight: 600; text-decoration: none; border: 0; box-shadow: var(--shadow-3);"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> WhatsApp Us</a>
-
-</div>
-<script>
-(function(){
-  var btns = document.querySelectorAll('.re-toggle button');
-  var panels = document.querySelectorAll('[data-panel]');
-  btns.forEach(function(b){
-    b.addEventListener('click', function(){
-      var aud = b.getAttribute('data-aud');
-      btns.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-      panels.forEach(function(p){ p.hidden = p.getAttribute('data-panel') !== aud; });
-    });
-  });
-})();
-</script>
+<a href="https://wa.me/60122580157" class="re-float" aria-label="Chat with Retail Edge on WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg><span>WhatsApp Us</span></a>
+<script src="js/site.js"></script>
 </body>
 </html>

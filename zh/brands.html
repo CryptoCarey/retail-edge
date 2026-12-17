@@ -3,190 +3,155 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Retail Edge 品牌服务</title>
-<meta name="description" content="为进入或拓展马来西亚及东盟市场的零售品牌提供市场进入、选址及租约谈判咨询。">
+<title>品牌服务 | Retail Edge</title>
+<meta name="description" content="为零售品牌提供马来西亚市场进入、选址比较、租赁谈判、本地合作伙伴、开业支持及门店扩张服务。">
 <link rel="icon" href="../assets/logo-retailedge.png">
 <link rel="stylesheet" href="../css/colors_and_type.zh.css">
 <link rel="stylesheet" href="../css/site.css">
-<style>
-body{margin:0}
-a{color:#1f5fbf}a:hover{color:#0f3a7a}
-@keyframes reRise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
-.re-home-bar{transform-origin:bottom;animation:reRise 760ms cubic-bezier(0.2,0,0,1) both}
-.re-home-bar.d2{animation-delay:120ms}
-.re-home-bar.d3{animation-delay:240ms}
-.re-home-bar.d4{animation-delay:360ms}
-@media (prefers-reduced-motion: reduce){.re-home-bar{animation:none}}
-
-/* Static site additions */
-.re-toggle button{font-family:var(--font-display);font-size:14px;font-weight:600;padding:12px 20px;min-height:44px;border:0;border-radius:999px;cursor:pointer;background:transparent;color:var(--fg-3)}
-.re-toggle button[aria-pressed="true"]{background:#fff;color:var(--fg-1);box-shadow:var(--shadow-2)}
-[hidden]{display:none !important}
-
-.re-lang{display:flex;align-items:center;gap:6px;font-family:var(--font-display);font-size:13px;font-weight:600}
-.re-lang a,.re-lang strong{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;border:0;text-decoration:none}
-.re-lang a{color:var(--fg-3)}.re-lang a:hover{color:var(--fg-1)}
-.re-lang strong{color:var(--fg-1)}
-.re-lang .sep{color:var(--border-2)}
-
-body,.re-hero-title,h1,h2,h3,h4,p,.re-btn{font-family:'Inter Tight','PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif}
-.re-hero-title,h1,h2,h3{letter-spacing:0}
-.re-eyebrow,.re-footer-h{letter-spacing:0.08em}
-.re-hero-title{line-height:1.2}
-
-.re-wechat{display:none;position:fixed;inset:0;z-index:100;align-items:center;justify-content:center;padding:24px}
-.re-wechat:target{display:flex}
-.re-wechat-backdrop{position:absolute;inset:0;background:rgba(14,16,36,0.6);border:0}
-.re-wechat-box{position:relative;background:#fff;border-radius:12px;padding:32px;max-width:360px;width:100%;text-align:center;box-shadow:var(--shadow-4)}
-.re-wechat-box h2{font-size:24px;margin:0 0 16px}
-.re-wechat-box img{width:240px;height:240px;display:block;margin:0 auto}
-.re-wechat-box p{font-size:14px;margin-top:12px}
-.re-wechat-close{position:absolute;top:8px;right:8px;min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;color:var(--fg-3);border:0;font-size:14px}
-.re-copy{font-family:var(--font-display);font-size:13px;font-weight:600;margin-left:8px;padding:6px 12px;min-height:32px;border:1px solid var(--border-2);border-radius:4px;background:#fff;color:var(--re-blue-700);cursor:pointer}
-</style>
+<link rel="stylesheet" href="../css/re-site.css">
 <link rel="alternate" hreflang="en" href="../brands.html">
 <link rel="alternate" hreflang="zh-Hans" href="brands.html">
 </head>
-<body>
-<div style="width: 100%; min-height: 100%; background: #eef1f8; font-family: var(--font-body); color: var(--fg-1);">
-<header style="position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.94); border-bottom: 1px solid var(--border-1);">
-<div class="re-nav-inner" style="flex-wrap: wrap;">
-<a href="index.html" class="re-nav-logo">
-<img src="../assets/logo-retailedge.png" alt="Retail Edge 首页" style="width: 52px; height: 52px; border-radius: 8px;">
-<span class="re-nav-wordmark" style="font-size: 24px;"><span class="r">retail</span><span class="e">edge</span></span>
+<body class="lang-zh">
+<a class="re-skip" href="#main">跳至正文</a>
+<header class="re-top">
+<div class="re-top-inner">
+<a href="index.html" class="re-nav-logo" aria-label="Retail Edge 首页">
+<img src="../assets/logo-retailedge.png" alt="" width="48" height="48">
+<span class="re-nav-wordmark"><span class="r">retail</span><span class="e">edge</span></span>
 </a>
-<nav class="re-nav-links" aria-label="主导航">
-<a href="landlords.html">业主</a>
-<a href="brands.html" aria-current="page" style="color: var(--fg-1); font-weight: 600; border-bottom: 2px solid var(--re-blue-500); padding-bottom: 4px;">品牌</a>
-<a href="principal.html">首席顾问</a>
-<a href="engage.html">合作模式</a>
+<nav class="re-mainnav" id="mainnav" aria-label="主导航">
+<a href="about.html">关于我们</a>
+<a href="landlords.html">业主服务</a>
+<a href="brands.html" aria-current="page">品牌服务</a>
+<a href="insights.html">行业洞察</a>
+<a href="contact.html" class="re-btn re-btn-primary re-btn-sm">联系我们</a>
 </nav>
-<a href="contact.html" class="re-btn re-btn-primary re-btn-sm">联系我们 <span class="re-arr">→</span></a>
 <div class="re-lang" role="group" aria-label="语言"><a href="../brands.html" lang="en" hreflang="en">ENG</a><span class="sep" aria-hidden="true">|</span><strong aria-current="true">中文</strong></div>
+<button type="button" class="re-menu-btn" aria-expanded="false" aria-controls="mainnav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><span>菜单</span></button>
 </div>
 </header>
-<section class="re-hero-wrap" style="padding: 96px 0 80px;">
+<main id="main">
+<section class="re-intro">
 <div class="re-container">
-<div style="max-width: 820px;">
-<div class="re-eyebrow" style="color: var(--re-blue-700);">致零售品牌及运营商</div>
-<h1 class="re-hero-title" style="margin: 20px 0 24px;">找到合适的铺位，签下<span class="re-u">经得起损益考验的租约</span>。</h1>
-<p class="re-hero-sub">业主按照他们认为您愿意付的价格来定租金。我们也为业主提供顾问服务，因此知道谈判空间在哪里。</p>
-<div class="re-hero-cta" style="margin-bottom: 0;">
-<a href="contact.html" class="re-btn re-btn-primary">预约洽谈 <span class="re-arr">→</span></a>
-<a href="landlords.html" class="re-btn re-btn-ghost" style="color: var(--re-blue-700);">您是业主？</a>
-</div>
-</div>
+<p class="re-eyebrow">零售商与品牌</p>
+<h1 class="re-title">找到合适的铺位，谈下支持您业务发展的租约条款。</h1>
+<p class="re-lede">签约之前，关键问题是门店能否赚取足够收入来承担租金及其他占用成本。我们以切合实际的营业额预测和清晰的租约条款分析，协助您作出判断。</p>
+<div class="re-cta-row"><a href="contact.html" class="re-btn re-btn-primary">探讨您的项目 <span class="re-arr" aria-hidden="true">→</span></a><a href="about.html#paul" class="re-btn re-btn-ghost">关于 Paul Gibbons</a></div>
 </div>
 </section>
-<section style="background: #ffffff; padding: 96px 0;">
+<section class="re-section-light re-feature">
+<div class="re-container re-feature-grid">
+<div>
+<p class="re-eyebrow">重点服务</p>
+<h2 class="re-h2">中国品牌进军马来西亚市场</h2>
+<p class="re-section-lede">马来西亚消费市场多元，商场格局、租约惯例和本地合规要求都与国内不同。我们协助中国品牌在投入资金前看清市场，并找到合适的落地方式。</p>
+</div>
+<ul class="re-checks">
+<li><strong>市场评估</strong>：本地需求、竞争品牌及价格带，判断产品是否需要调整。</li>
+<li><strong>商场与铺位</strong>：比较吉隆坡及其他城市的商场，评估客群、人流与租金是否匹配。</li>
+<li><strong>租约谈判</strong>：解读本地常见的租约结构、押金、装修期与免租期，争取合理条款。</li>
+<li><strong>落地方式</strong>：直营、特许经营或与本地伙伴合作，按风险与投入选择合适模式。</li>
+<li><strong>开业筹备</strong>：公司设立、执照申请及开业前的各项准备。</li>
+</ul>
+</div>
+</section>
+<section class="re-section-light">
 <div class="re-container">
-<div class="re-section-head">
-<div class="re-eyebrow" style="color: var(--re-blue-700);">品牌服务</div>
-<h2 class="re-h2" style="margin-top: 14px;">我们为进入或拓展马来西亚及东盟市场的品牌提供的服务。</h2>
-</div>
-<div style="border-top: 1px solid var(--border-1);">
-<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; padding: 28px 4px; border-bottom: 1px solid var(--border-1);">
-<span style="font-family: var(--font-mono); font-size: 13px; color: var(--re-blue-700); padding-top: 4px;">01</span>
-<div><h3 class="re-h3" style="font-size: 22px;">市场进入可行性研究</h3><p style="margin-top: 8px; font-size: 16px; max-width: 760px;">在投入之前，先完成需求规模评估、客户画像及选址匹配分析。</p></div>
-</div>
-<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; padding: 28px 4px; border-bottom: 1px solid var(--border-1);">
-<span style="font-family: var(--font-mono); font-size: 13px; color: var(--re-blue-700); padding-top: 4px;">02</span>
-<div><h3 class="re-h3" style="font-size: 22px;">选址搜索及候选清单</h3><p style="margin-top: 8px; font-size: 16px; max-width: 760px;">根据商圈、周边租户及租售比制定候选清单，并提供交易支持直至收到献议书。</p></div>
-</div>
-<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; padding: 28px 4px; border-bottom: 1px solid var(--border-1);">
-<span style="font-family: var(--font-mono); font-size: 13px; color: var(--re-blue-700); padding-top: 4px;">03</span>
-<div><h3 class="re-h3" style="font-size: 22px;">租赁谈判</h3><p style="margin-top: 8px; font-size: 16px; max-width: 760px;">租金、优惠条件、装修补贴及退出条款，由熟悉业主立场的人替您谈判。</p></div>
-</div>
-<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; padding: 28px 4px; border-bottom: 1px solid var(--border-1);">
-<span style="font-family: var(--font-mono); font-size: 13px; color: var(--re-blue-700); padding-top: 4px;">04</span>
-<div><h3 class="re-h3" style="font-size: 22px;">特许经营/合作伙伴搜索</h3><p style="margin-top: 8px; font-size: 16px; max-width: 760px;">搜索、筛选并落实合适的本地合作伙伴，完成市场建立。</p></div>
-</div>
-<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; padding: 28px 4px; border-bottom: 1px solid var(--border-1);">
-<span style="font-family: var(--font-mono); font-size: 13px; color: var(--re-blue-700); padding-top: 4px;">05</span>
-<div><h3 class="re-h3" style="font-size: 22px;">外资品牌落地指导</h3><p style="margin-top: 8px; font-size: 16px; max-width: 760px;">法规、许可证、公司注册，以及在马来西亚开店的实际步骤。</p></div>
-</div>
-<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; padding: 28px 4px; border-bottom: 1px solid var(--border-1);">
-<span style="font-family: var(--font-mono); font-size: 13px; color: var(--re-blue-700); padding-top: 4px;">06</span>
-<div><h3 class="re-h3" style="font-size: 22px;">门店网络优化</h3><p style="margin-top: 8px; font-size: 16px; max-width: 760px;">开店、关店、搬迁或调整面积，并为下一阶段增长做空白市场分析。</p></div>
-</div>
-</div>
+<p class="re-eyebrow">服务内容</p>
+<h2 class="re-h2">我们为零售商与品牌提供的服务</h2>
+<p class="re-section-lede">此类工作由曾任 Sports Direct 马来西亚董事总经理16年的 Paul Gibbons 主导。</p>
+<ul class="re-services">
+<li><h3>市场进入</h3><p>在马来西亚投入资金前，评估市场需求、本地竞争对手及产品适配度。</p></li>
+<li><h3>选址比较</h3><p>从预期营业额、租金、人流及客群匹配度比较候选铺位。</p></li>
+<li><h3>租赁谈判</h3><p>我们会根据每家门店可能实现的营业额，评估租金、优惠条件及其他租约条款。</p></li>
+<li><h3>本地合作伙伴</h3><p>寻找并评估特许经营、分销或合资伙伴。</p></li>
+<li><h3>开业支持</h3><p>执照申请、公司设立，以及按时开业的各项实际步骤。</p></li>
+<li><h3>门店扩张</h3><p>规划下一家店开在哪里，以及何时迁址、调整面积或关店。</p></li>
+</ul>
 </div>
 </section>
-<section style="background: #eef1f8; padding: 96px 0;">
+<section class="re-section-tint">
 <div class="re-container">
-<div class="re-section-head">
-<div class="re-eyebrow" style="color: var(--re-blue-700);">项目流程</div>
-<h2 class="re-h2" style="margin-top: 14px;">从初步沟通到开业当天，5个阶段均由首席顾问主导。</h2>
-<p class="re-section-sub">典型的品牌委托项目流程。</p>
+<p class="re-eyebrow">我们的方法</p>
+<h2 class="re-h2">从市场评估到开业当天</h2>
+<ol class="re-steps">
+<li><span class="re-step-num">01</span><h3>了解品牌</h3><p>您的门店业态、单店经济模型及增长计划。</p></li>
+<li><span class="re-step-num">02</span><h3>研判市场</h3><p>市场需求、竞争对手，以及适合您客群的商场。</p></li>
+<li><span class="re-step-num">03</span><h3>比较铺位</h3><p>实地考察、商圈核查，并对每个选项做营业额与租金分析。</p></li>
+<li><span class="re-step-num">04</span><h3>谈判</h3><p>租金、装修补贴、免租期及退出条款。</p></li>
+<li><span class="re-step-num">05</span><h3>开业</h3><p>合作伙伴、执照及开店筹备，直至开业当天。</p></li>
+</ol>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
-<div style="background: #ffffff; border: 1px solid var(--border-1); border-radius: 12px; padding: 24px;"><div style="font-family: var(--font-mono); font-size: 12px; color: var(--re-blue-700);">01</div><h3 class="re-h3" style="font-size: 20px; margin: 12px 0 8px;">初步沟通</h3><p style="font-size: 14px;">了解您的门店业态、单店经济模型，以及3年后的目标。</p></div>
-<div style="background: #ffffff; border: 1px solid var(--border-1); border-radius: 12px; padding: 24px;"><div style="font-family: var(--font-mono); font-size: 12px; color: var(--re-blue-700);">02</div><h3 class="re-h3" style="font-size: 20px; margin: 12px 0 8px;">研判市场</h3><p style="font-size: 14px;">需求规模评估、客户画像，以及哪些商场真正适合您的品牌。</p></div>
-<div style="background: #ffffff; border: 1px solid var(--border-1); border-radius: 12px; padding: 24px;"><div style="font-family: var(--font-mono); font-size: 12px; color: var(--re-blue-700);">03</div><h3 class="re-h3" style="font-size: 20px; margin: 12px 0 8px;">筛选铺位</h3><p style="font-size: 14px;">实地考察、商圈核查，并为每个选项测算租售比。</p></div>
-<div style="background: #ffffff; border: 1px solid var(--border-1); border-radius: 12px; padding: 24px;"><div style="font-family: var(--font-mono); font-size: 12px; color: var(--re-blue-700);">04</div><h3 class="re-h3" style="font-size: 20px; margin: 12px 0 8px;">谈判</h3><p style="font-size: 14px;">租金、装修补贴、免租期及退出条款，由熟悉业主立场的人替您争取。</p></div>
-<div style="background: #ffffff; border: 1px solid var(--border-1); border-radius: 12px; padding: 24px;"><div style="font-family: var(--font-mono); font-size: 12px; color: var(--re-blue-700);">05</div><h3 class="re-h3" style="font-size: 20px; margin: 12px 0 8px;">开业</h3><p style="font-size: 14px;">合作伙伴、执照及开店筹备支持，直至开业当天。</p></div>
+</section>
+<section class="re-section-light" id="engage">
+<div class="re-container">
+<p class="re-eyebrow">合作方式</p>
+<h2 class="re-h2">与我们合作的方式</h2>
+<p class="re-section-lede">每一项委托均由首席顾问主导。我们会按您的决策需要议定合作方式，并在开展工作前说明收费基础。</p>
+<div class="re-grid-2">
+<article class="re-card"><h3>项目制</h3><p>针对明确问题、产出清晰的项目，例如可行性研究、选址比较、租户组合方案或尽职调查。范围与时间在项目开始时议定。</p></article>
+<article class="re-card"><h3>常年顾问</h3><p>适用于需要持续决策的情况，例如招商计划、门店拓展或资产组合检讨。我们持续跟进，随时就出现的问题提供意见。</p></article>
+<article class="re-card"><h3>外部高管</h3><p>在品牌落地、业务扭亏或交接期间，首席顾问可在约定期限内出任临时首席执行官、首席运营官或商务总监。</p></article>
+<article class="re-card"><h3>部分业绩挂钩安排</h3><p>部分代理或交易委托，可将部分费用与约定成果挂钩，例如租约签署或交易完成。</p></article>
 </div>
 </div>
 </section>
-<section style="background: #ffffff; padding: 56px 0; border-top: 1px solid var(--border-1);">
-<div class="re-container" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;">
-<p style="font-size: 20px; font-weight: 600; color: var(--fg-1); max-width: 720px;">我们同时为业主提供顾问服务，因此知道您的下一位业主会如何解读您的报价。</p>
-<a href="landlords.html" class="re-btn re-btn-ghost" style="color: var(--re-blue-700);">业主服务 <span class="re-arr">→</span></a>
-</div>
-</section>
-<section class="re-section re-section-dark">
-<div class="re-container" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px;">
-<div style="max-width: 640px;">
-<div class="re-eyebrow re-eyebrow-dark">联系我们</div>
-<h2 class="re-h2" style="color: #ffffff; margin-top: 14px;">一次对话，即刻启动。</h2>
-<p style="color: rgba(255,255,255,0.78); font-size: 17px; margin-top: 14px;">请告诉我们您的资产或品牌情况。所有洽谈均予保密，并由首席顾问主导。</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px;">
-<a href="#wechat" class="re-btn" style="background: var(--re-blue-700); color: #ffffff;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> 微信联系</a>
-<a href="https://wa.me/60122580157" class="re-btn" style="background: transparent; color: #ffffff; border: 1px solid rgba(255,255,255,0.32);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> WhatsApp</a>
-<a href="contact.html" class="re-btn" style="background: transparent; color: #ffffff; border: 1px solid rgba(255,255,255,0.32);">联系方式 <span class="re-arr">→</span></a>
+<section class="re-section-tint">
+<div class="re-container">
+<p class="re-eyebrow">延伸阅读</p>
+<div class="re-grid-2">
+<a class="re-related" href="insights-first-store.html"><span class="re-tag">行业洞察</span><span class="re-related-title">在马来西亚开设首家门店之前</span><span class="re-more">阅读全文 <span class="re-arr" aria-hidden="true">→</span></span></a>
+<a class="re-related" href="insights-location-value.html"><span class="re-tag">行业洞察</span><span class="re-related-title">哪个铺位更划算？</span><span class="re-more">阅读全文 <span class="re-arr" aria-hidden="true">→</span></span></a>
 </div>
 </div>
 </section>
+<section class="re-band">
+<div class="re-container re-band-inner">
+<div>
+<h2 class="re-h2">欢迎与我们探讨您的项目。</h2>
+<p>Carey Wong 是您的首要联系人，会根据您的项目，为您安排与 Lloyd 或 Paul 的保密洽谈。</p>
+</div>
+<div class="re-band-actions">
+<a href="#wechat" class="re-btn re-btn-primary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> 微信联系</a>
+<a href="https://wa.me/60122580157" class="re-btn re-btn-onink"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> WhatsApp</a>
+<a href="contact.html" class="re-btn re-btn-onink">联系方式 <span class="re-arr" aria-hidden="true">→</span></a>
+</div>
+</div>
+</section>
+</main>
 <footer class="re-footer">
 <div class="re-container">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+<div class="re-foot-grid">
 <div class="re-footer-brand">
-<img src="../assets/logo-retailedge.png" alt="Retail Edge" style="border-radius: 8px;">
-<div class="re-footer-tag">精品零售顾问  ·  首席主导  ·  实战基因</div>
+<img src="../assets/logo-retailedge.png" alt="Retail Edge" width="72" height="72">
+<p class="re-footer-tag">独立零售顾问  ·  吉隆坡</p>
 </div>
-<div class="re-footer-cols" style="display: block;">
-<div class="re-footer-h">服务</div>
-<a href="landlords.html">业主与资产顾问</a>
-<a href="brands.html">品牌方代理</a>
-<a href="brands.html">市场进入</a>
-<a href="engage.html">外部高管顾问</a>
+<div class="re-foot-col">
+<p class="re-footer-h">服务</p>
+<a href="landlords.html">业主服务</a>
+<a href="brands.html">品牌服务</a>
+<a href="insights.html">行业洞察</a>
 </div>
-<div class="re-footer-cols" style="display: block;">
-<div class="re-footer-h">公司</div>
+<div class="re-foot-col">
+<p class="re-footer-h">公司</p>
 <a href="index.html">首页</a>
-<a href="principal.html">首席顾问</a>
-<a href="engage.html">合作模式</a>
+<a href="about.html">关于我们</a>
 <a href="contact.html">联系我们</a>
 </div>
-<div class="re-footer-cols" style="display: block;">
-<div class="re-footer-h">办公室</div>
-<div class="re-footer-line">VO3-11-02, Designer Office</div>
-<div class="re-footer-line">Lingkaran SV, Sunway Velocity</div>
-<div class="re-footer-line">55100 Kuala Lumpur</div>
+<div class="re-foot-col">
+<p class="re-footer-h">办公室</p>
+<p>VO3-11-02, Designer Office<br>Lingkaran SV, Sunway Velocity<br>55100 Kuala Lumpur</p>
 </div>
 </div>
 <div class="re-footer-rule"></div>
-<div class="re-footer-legal" style="flex-wrap: wrap; gap: 8px;">
+<div class="re-footer-legal">
 <span>© 2026 Retail Edge PLT  ·  LLP0043194-LGN</span>
 <span>马来西亚吉隆坡</span>
 </div>
 </div>
 </footer>
-
-<a href="#wechat" aria-label="微信联系 Retail Edge" style="position: fixed; right: 24px; bottom: 24px; z-index: 30; display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; min-height: 52px; border-radius: 999px; background: var(--re-blue-700); color: #ffffff; font-family: var(--font-display); font-size: 15px; font-weight: 600; text-decoration: none; border: 0; box-shadow: var(--shadow-3);"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> 微信联系</a>
-
-</div>
+<a href="#wechat" class="re-float" aria-label="微信联系 Retail Edge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg><span>微信联系</span></a>
 <div id="wechat" class="re-wechat" role="dialog" aria-modal="true" aria-labelledby="wechat-title">
 <a href="#" class="re-wechat-backdrop" aria-label="关闭" tabindex="-1"></a>
 <div class="re-wechat-box">
@@ -197,14 +162,6 @@ body,.re-hero-title,h1,h2,h3,h4,p,.re-btn{font-family:'Inter Tight','PingFang SC
 <p>微信号：<strong>CareyWong1234</strong><button type="button" class="re-copy" data-copy="CareyWong1234">复制</button></p>
 </div>
 </div>
-<script>
-document.querySelectorAll('.re-copy').forEach(function(b){
-  b.addEventListener('click', function(){
-    var t = b.getAttribute('data-copy');
-    var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 2000); };
-    if (navigator.clipboard) { navigator.clipboard.writeText(t).then(done, done); } else { done(); }
-  });
-});
-</script>
+<script src="../js/site.js"></script>
 </body>
 </html>
