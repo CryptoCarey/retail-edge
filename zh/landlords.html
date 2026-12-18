@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>业主服务 | Retail Edge</title>
-<meta name="description" content="为马来西亚购物中心提供可行性研究、商圈分析、铺位规划、主力店策略、租户组合、招商、重新定位及运营表现服务。">
+<meta name="description" content="为马来西亚购物中心提供可行性研究、商圈调研、主力店策略、租户组合、招商及重新定位服务，并附租金计算器。">
 <link rel="icon" href="../assets/logo-retailedge.png">
 <link rel="stylesheet" href="../css/colors_and_type.zh.css">
 <link rel="stylesheet" href="../css/site.css">
@@ -36,71 +36,212 @@
 <div class="re-container">
 <p class="re-eyebrow">发展商与业主</p>
 <h1 class="re-title">吸引合适的租户，实现具竞争力的租金，建立可持续的租户组合。</h1>
-<p class="re-lede">决定购物中心表现的关键决策往往在早期作出：建多大、引进哪些主力店、其余铺位如何招商。我们协助您以租户实际愿意承诺的条件来验证这些决策。</p>
-<div class="re-cta-row"><a href="contact.html" class="re-btn re-btn-primary">探讨您的项目 <span class="re-arr" aria-hidden="true">→</span></a><a href="about.html#lloyd" class="re-btn re-btn-ghost">关于 Lloyd Parker</a></div>
+<p class="re-lede">决定商场表现的关键决策往往在早期作出：建多大、引进哪些主力店、其余铺位如何招商。</p>
+<p class="re-question">哪种租户组合既能满足本地商圈的需求，又能支撑可持续的租金收入？</p><div class="re-cta-row"><a href="#rent-calculator" class="re-btn re-btn-primary">使用租金计算器 <span class="re-arr" aria-hidden="true">→</span></a><a href="contact.html" class="re-btn re-btn-ghost">联系我们</a></div>
 </div>
 </section>
-<section class="re-section-light">
+<section class="re-sec re-sec-white">
 <div class="re-container">
-<p class="re-eyebrow">服务内容</p>
+<p class="re-eyebrow">可行性与招商</p>
 <h2 class="re-h2">我们为发展商与业主提供的服务</h2>
-<p class="re-section-lede">此类工作由曾任 Suria KLCC 总经理9年的 Lloyd Parker 主导。</p>
+<p class="re-section-lede">从初步可行性研究到租约签署，以及营运中商场的表现。</p>
 <ul class="re-services">
-<li><h3>可行性研究</h3><p>在设计定案前，验证零售项目的规模、业态及租金假设。</p></li>
-<li><h3>商圈分析</h3><p>了解周边居民与上班族的分布、消费习惯，以及他们现在去哪些商场。</p></li>
-<li><h3>铺位面积与布局</h3><p>规划铺位面积组合及计租面积（NLA，即租户实际计租的净面积），使布局符合实际需求。</p></li>
-<li><h3>主力店策略</h3><p>确定商场需要哪些主力店、它们的要求，以及如何带动人流经过其他铺位。</p></li>
-<li><h3>租户组合</h3><p>制定商场应引进的业态与品牌，以及各自的位置安排。</p></li>
-<li><h3>招商</h3><p>排定目标租户优先次序、准备洽谈方案，并协助谈判直至租约签署。</p></li>
-<li><h3>重新定位</h3><p>检讨租户或人流流失的商场，并规划资产增值计划（AEI，即对商场布局、设施或经营内容的升级改造）。</p></li>
-<li><h3>运营表现</h3><p>将租金、出租率及净物业收入（NPI，即扣除运营成本后的收入）与同类商场作对比。</p></li>
+<li><h3>可行性研究</h3><p>在设计定案前，验证项目的规模、业态及租金假设。</p></li>
+<li><h3>商圈调研</h3><p>了解谁能方便到达地块、他们的消费习惯，以及他们目前去哪些商场。</p></li>
+<li><h3>铺位面积与布局</h3><p>规划铺位组合及计租面积（NLA，即租户实际计租的净面积），使其符合实际需求。</p></li>
+<li><h3>主力店策略</h3><p>确定商场需要哪些主力店，以及如何带动人流经过其他铺位。</p></li>
+<li><h3>租户组合与招商</h3><p>制定目标业态与品牌，准备洽谈方案，并协助谈判直至签约。</p></li>
+<li><h3>重新定位</h3><p>检讨租户或人流流失的商场，并规划资产增值计划（AEI，即对布局、设施或经营内容的升级）。</p></li>
+<li><h3>运营表现</h3><p>将租金、出租率及净物业收入（NPI，即扣除运营成本后的收入）与同类商场对比。</p></li>
 </ul>
 </div>
 </section>
-<section class="re-section-tint">
+<section class="re-sec re-sec-grey" id="rent-calculator">
+<div class="re-container">
+<p class="re-eyebrow">计算器</p>
+<h2 class="re-h2">您的商场能产生多少租金？</h2>
+<p class="re-section-lede">输入商场数据，了解出租率变化如何影响年度基本租金。所有计算均在您的浏览器内完成，输入的资料不会被发送或储存。</p>
+<div class="re-calc" data-calc="rent">
+<form class="re-calc-inputs" novalidate onsubmit="return false">
+<div class="re-field">
+<label for="rc-nla">计租面积（NLA）</label>
+<div class="re-input-wrap"><input id="rc-nla" name="rc-nla" type="text" inputmode="decimal" autocomplete="off" value="150,000" data-default="150,000" aria-describedby="rc-nla-err rc-nla-help"><span class="re-affix">平方英尺</span></div>
+<p class="re-help" id="rc-nla-help">租户实际计租的净面积。</p><p class="re-err" id="rc-nla-err" role="alert" hidden></p>
+</div>
+<div class="re-field">
+<label for="rc-rate">每平方英尺月平均基本租金（已出租面积）</label>
+<div class="re-input-wrap"><span class="re-affix">RM</span><input id="rc-rate" name="rc-rate" type="text" inputmode="decimal" autocomplete="off" value="6.00" data-default="6.00" aria-describedby="rc-rate-err"></div>
+<p class="re-err" id="rc-rate-err" role="alert" hidden></p>
+</div>
+<div class="re-field">
+<label for="rc-occ">出租率</label>
+<div class="re-occ">
+<input id="rc-occ-range" type="range" min="0" max="100" step="1" value="90" aria-label="出租率滑块" aria-describedby="rc-occ-err">
+<div class="re-input-wrap re-input-sm"><input id="rc-occ" name="rc-occ" type="text" inputmode="decimal" autocomplete="off" value="90" data-default="90" aria-describedby="rc-occ-err"><span class="re-affix">%</span></div>
+</div>
+<p class="re-err" id="rc-occ-err" role="alert" hidden></p>
+</div>
+<button type="button" class="re-btn re-btn-ghost re-reset">重置</button>
+</form>
+<div class="re-calc-out">
+<div class="re-result" aria-live="polite">
+<p class="re-result-label">年度基本租金总额</p>
+<p class="re-result-big" id="rc-annual">RM9,720,000</p>
+<p class="re-blocked-msg" role="status" hidden></p>
+<dl class="re-result-dl">
+<div><dt>已出租面积</dt><dd id="rc-occupied">135,000 平方英尺</dd></div>
+<div><dt>每月基本租金总额</dt><dd id="rc-monthly">RM810,000</dd></div>
+</dl>
+</div>
+<div id="rc-chart" data-dep><figure class="re-chart">
+<p class="re-chart-title">不同出租率下的年度基本租金</p>
+<div class="re-hbar">
+<div class="re-hbar-row">
+<span class="re-hbar-label">80%</span>
+<span class="re-hbar-track"><span class="re-hbar-fill" style="width: 80.0%"><span class="re-hbar-val">864万令吉</span></span></span>
+</div><div class="re-hbar-row">
+<span class="re-hbar-label">90%（您的情境）</span>
+<span class="re-hbar-track"><span class="re-hbar-fill re-fill-sel" style="width: 90.0%"><span class="re-hbar-val">972万令吉</span></span></span>
+</div><div class="re-hbar-row">
+<span class="re-hbar-label">95%</span>
+<span class="re-hbar-track"><span class="re-hbar-fill" style="width: 95.0%"><span class="re-hbar-val">1,026万令吉</span></span></span>
+</div><div class="re-hbar-row">
+<span class="re-hbar-label">100%</span>
+<span class="re-hbar-track"><span class="re-hbar-fill" style="width: 100.0%"><span class="re-hbar-val">1,080万令吉</span></span></span>
+</div>
+<div class="re-hbar-axis" aria-hidden="true"><span class="re-hbar-label"></span><span class="re-hbar-ticks"></span></div>
+</div>
+<figcaption></figcaption>
+</figure></div>
+<details class="re-table-wrap" data-dep>
+<summary>以表格查看</summary>
+<table class="re-table re-num" id="rc-table">
+<caption>各出租率下的年度基本租金</caption>
+<thead><tr><th scope="col">出租率</th><th scope="col">年度基本租金</th></tr></thead>
+<tbody><tr><th scope="row">80%</th><td>RM8,640,000</td></tr><tr><th scope="row">90%</th><td>RM9,720,000</td></tr><tr><th scope="row">95%</th><td>RM10,260,000</td></tr><tr><th scope="row">100%</th><td>RM10,800,000</td></tr></tbody>
+</table>
+</details>
+<p class="re-caption">示例数字，按稳定出租率计算的年度基本租金。不包括服务费、免租期、营业额租金、欠租及运营开支。</p>
+<a href="contact.html" class="re-btn re-btn-primary">联系我们 <span class="re-arr" aria-hidden="true">→</span></a>
+</div>
+</div>
+</div>
+</section>
+<section class="re-sec re-sec-white" id="catchment">
+<div class="re-container re-split">
+<div>
+<p class="re-eyebrow">市场调研</p>
+<h2 class="re-h2">谁能方便到达商场，周边还有什么</h2>
+<p>我们会分析顾客愿意前往的距离、他们居住和工作的地方、出行方式，以及他们目前去哪些商场。车程通常比直线距离更重要，因为一条高速公路或一座桥，都可能扩大或缩小商圈范围。</p>
+<p>我们再分别评估每个车程范围内的住户、消费力及竞争情况，作为确定商场规模和租户组合的依据。</p>
+</div>
+<figure class="re-chart">
+<p class="re-chart-title">虚构地块的车程商圈 <span class="re-badge-ex">仅为示意</span></p>
+<svg class="re-catch" viewBox="0 0 420 360" role="img" aria-labelledby="catch-desc">
+<desc id="catch-desc">示意图：一个虚构地块，显示10、20及30分钟车程范围、两条主要道路、三个住宅区及两个竞争商场。并非基于真实地点或数据。</desc>
+<rect width="420" height="360" fill="#f6f7fb"></rect>
+<path d="M210 22 C318 30 392 104 392 186 C392 278 318 340 212 340 C102 342 26 280 30 184 C34 96 104 16 210 22 Z" fill="#e7ecfa" stroke="#9fb3e6" stroke-dasharray="5 4"></path>
+<path d="M212 76 C284 80 336 128 334 186 C332 250 280 290 210 288 C140 288 90 246 90 186 C90 122 142 72 212 76 Z" fill="#d6e0f7" stroke="#7f9be0" stroke-dasharray="5 4"></path>
+<path d="M211 130 C246 130 272 154 272 184 C272 216 246 238 210 238 C176 238 150 214 150 184 C150 152 176 128 211 130 Z" fill="#c1d1f3" stroke="#5f84d9"></path>
+<path d="M0 214 C120 196 300 170 420 150" stroke="#6b6e85" stroke-width="7" fill="none" stroke-linecap="round"></path>
+<path d="M0 214 C120 196 300 170 420 150" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="8 6" fill="none"></path>
+<path d="M150 0 C178 90 196 140 210 184 C224 230 236 290 250 360" stroke="#9295ab" stroke-width="4" fill="none"></path>
+<g fill="#ffffff" stroke="#6b6e85">
+<rect x="112" y="98" width="46" height="30" rx="4"></rect><rect x="268" y="232" width="52" height="34" rx="4"></rect><rect x="60" y="262" width="46" height="30" rx="4"></rect>
+</g>
+<g fill="#6b6e85"><rect x="118" y="104" width="8" height="8"></rect><rect x="130" y="104" width="8" height="8"></rect><rect x="142" y="104" width="8" height="8"></rect><rect x="118" y="116" width="8" height="8"></rect><rect x="130" y="116" width="8" height="8"></rect>
+<rect x="275" y="239" width="8" height="8"></rect><rect x="287" y="239" width="8" height="8"></rect><rect x="299" y="239" width="8" height="8"></rect><rect x="275" y="251" width="8" height="8"></rect><rect x="287" y="251" width="8" height="8"></rect><rect x="299" y="251" width="8" height="8"></rect>
+<rect x="66" y="268" width="8" height="8"></rect><rect x="78" y="268" width="8" height="8"></rect><rect x="90" y="268" width="8" height="8"></rect><rect x="66" y="280" width="8" height="8"></rect></g>
+<rect x="330" y="80" width="22" height="22" rx="3" fill="#6030c0"></rect><rect x="58" y="160" width="22" height="22" rx="3" fill="#6030c0"></rect>
+<circle cx="210" cy="184" r="12" fill="#1f5fbf" stroke="#ffffff" stroke-width="3"></circle>
+<text x="210" y="168" text-anchor="middle" class="re-catch-t">地块</text>
+<text x="226" y="136" class="re-catch-s">10分钟</text>
+<text x="246" y="88" class="re-catch-s">20分钟</text>
+<text x="262" y="36" class="re-catch-s">30分钟</text>
+</svg>
+<ul class="re-legend">
+<li><span class="re-key" style="background: #1f5fbf; border-radius: 50%" aria-hidden="true"></span>虚构地块</li>
+<li><span class="re-key re-key-band" aria-hidden="true"></span>10、20、30分钟车程范围</li>
+<li><span class="re-key" style="background: #6b6e85" aria-hidden="true"></span>高速公路与主要道路</li>
+<li><span class="re-key re-key-res" aria-hidden="true"></span>住宅区</li>
+<li><span class="re-key" style="background: #6030c0" aria-hidden="true"></span>竞争商场</li>
+</ul>
+<figcaption>仅为示意。地块、范围及各项要素均为虚构，并非实测数据。</figcaption>
+</figure>
+</div>
+</section>
+<section class="re-sec re-sec-grey" id="tenant-mix">
+<div class="re-container re-split">
+<div>
+<p class="re-eyebrow">租户组合</p>
+<h2 class="re-h2">社区型商场可能如何分配空间</h2>
+<p>以下为假设的租户组合，按计租面积比例显示。实际商场的合适比例，取决于当地需求、周边竞争商场及可引进的主力店。</p>
+<div class="re-mix-note" id="mix-desc" aria-live="polite"><strong>请选择类别</strong><span>将鼠标移至、轻触或用键盘选择一个类别，查看它在商场中的作用。</span></div>
+</div>
+<figure class="re-mix" data-mix>
+<svg class="re-donut" viewBox="0 0 260 260" role="img" aria-label="假设租户组合环形图：超市及主力租户30%，餐饮25%，时装与生活方式15%，健康与美容10%，娱乐10%，服务10%。">
+<path class="re-seg" data-cat="0" d="M131.4 10.0 A120 120 0 0 1 244.6 165.7 L196.8 150.8 A70 70 0 0 0 130.8 60.0 Z" fill="#1f5fbf"></path><path class="re-seg" data-cat="1" d="M243.7 168.4 A120 120 0 0 1 94.3 244.6 L109.2 196.8 A70 70 0 0 0 196.3 152.4 Z" fill="#40b0e0"></path><path class="re-seg" data-cat="2" d="M91.6 243.7 A120 120 0 0 1 16.3 168.4 L63.7 152.4 A70 70 0 0 0 107.6 196.3 Z" fill="#6030c0"></path><path class="re-seg" data-cat="3" d="M15.4 165.7 A120 120 0 0 1 15.4 94.3 L63.2 109.2 A70 70 0 0 0 63.2 150.8 Z" fill="#9b8cf0"></path><path class="re-seg" data-cat="4" d="M16.3 91.6 A120 120 0 0 1 58.3 33.8 L88.2 73.9 A70 70 0 0 0 63.7 107.6 Z" fill="#0e8a7a"></path><path class="re-seg" data-cat="5" d="M60.6 32.1 A120 120 0 0 1 128.6 10.0 L129.2 60.0 A70 70 0 0 0 89.5 72.9 Z" fill="#f2a600"></path>
+<text x="130" y="124" text-anchor="middle" class="re-donut-c1">假设</text>
+<text x="130" y="146" text-anchor="middle" class="re-donut-c2">计租面积占比</text>
+</svg>
+<ul class="re-mix-legend">
+<li><button type="button" class="re-mix-item" data-cat="0" aria-pressed="false"><span class="re-key" style="background: #1f5fbf" aria-hidden="true"></span><span class="re-mix-name">超市及主力租户</span><span class="re-mix-pct">30%</span></button></li>
+<li><button type="button" class="re-mix-item" data-cat="1" aria-pressed="false"><span class="re-key" style="background: #40b0e0" aria-hidden="true"></span><span class="re-mix-name">餐饮</span><span class="re-mix-pct">25%</span></button></li>
+<li><button type="button" class="re-mix-item" data-cat="2" aria-pressed="false"><span class="re-key" style="background: #6030c0" aria-hidden="true"></span><span class="re-mix-name">时装与生活方式</span><span class="re-mix-pct">15%</span></button></li>
+<li><button type="button" class="re-mix-item" data-cat="3" aria-pressed="false"><span class="re-key" style="background: #9b8cf0" aria-hidden="true"></span><span class="re-mix-name">健康与美容</span><span class="re-mix-pct">10%</span></button></li>
+<li><button type="button" class="re-mix-item" data-cat="4" aria-pressed="false"><span class="re-key" style="background: #0e8a7a" aria-hidden="true"></span><span class="re-mix-name">娱乐</span><span class="re-mix-pct">10%</span></button></li>
+<li><button type="button" class="re-mix-item" data-cat="5" aria-pressed="false"><span class="re-key" style="background: #f2a600" aria-hidden="true"></span><span class="re-mix-name">服务</span><span class="re-mix-pct">10%</span></button></li>
+</ul>
+<template data-cat="0">超市及其他主力店带来稳定、频繁的到访，是商场其他铺位所依赖的客流来源。</template><template data-cat="1">咖啡馆与餐厅延长顾客停留时间，也让顾客在用餐时段及晚间有理由前来。</template><template data-cat="2">服装、鞋履及生活方式店铺为商场提供选择，方便顾客比较选购。</template><template data-cat="3">药房、诊所及美容店满足顾客经常性的日常需要。</template><template data-cat="4">电影院、儿童游乐区及各类活动吸引家庭客群，延长停留时间，周末尤其明显。</template><template data-cat="5">银行、电信、洗衣及维修等服务，为顾客在平日到访增添实用理由。</template><template data-name="0">超市及主力租户 · 30%</template><template data-name="1">餐饮 · 25%</template><template data-name="2">时装与生活方式 · 15%</template><template data-name="3">健康与美容 · 10%</template><template data-name="4">娱乐 · 10%</template><template data-name="5">服务 · 10%</template>
+<figcaption>假设组合，仅供说明。</figcaption>
+</figure>
+</div>
+</section>
+<section class="re-sec re-sec-white">
 <div class="re-container">
 <p class="re-eyebrow">我们的方法</p>
 <h2 class="re-h2">从初步评估到租约签署</h2>
 <ol class="re-steps">
-<li><span class="re-step-num">01</span><h3>了解资产</h3><p>了解您的地块或商场、目标，以及过去已尝试的做法。</p></li>
-<li><span class="re-step-num">02</span><h3>研判市场</h3><p>商圈、竞争商场，以及哪些零售商正在扩张。</p></li>
-<li><span class="re-step-num">03</span><h3>制定方案</h3><p>主力店、租户组合与布局，并以租金模型验证。</p></li>
-<li><span class="re-step-num">04</span><h3>接洽租户</h3><p>有针对性地接洽主力店及核心租户。</p></li>
-<li><span class="re-step-num">05</span><h3>达成条款</h3><p>从主要条款到租约谈判，直至签约。</p></li>
+<li><span class="re-step-num">01</span><div><h3>了解资产</h3><p>了解您的地块或商场、目标及过去的做法。</p></div></li>
+<li><span class="re-step-num">02</span><div><h3>研判市场</h3><p>商圈、竞争商场及正在扩张的零售商。</p></div></li>
+<li><span class="re-step-num">03</span><div><h3>制定方案</h3><p>主力店、租户组合与布局，并以租金模型验证。</p></div></li>
+<li><span class="re-step-num">04</span><div><h3>接洽租户</h3><p>有针对性地接洽主力店及核心租户。</p></div></li>
+<li><span class="re-step-num">05</span><div><h3>达成条款</h3><p>从主要条款到谈判，直至签约。</p></div></li>
 </ol>
 </div>
 </section>
-<section class="re-section-light" id="engage">
-<div class="re-container">
+<section class="re-sec re-sec-grey" id="engage">
+<div class="re-container re-split">
+<div>
 <p class="re-eyebrow">合作方式</p>
-<h2 class="re-h2">与我们合作的方式</h2>
-<p class="re-section-lede">每一项委托均由首席顾问主导。我们会按您的决策需要议定合作方式，并在开展工作前说明收费基础。</p>
-<div class="re-grid-2">
-<article class="re-card"><h3>项目制</h3><p>针对明确问题、产出清晰的项目，例如可行性研究、选址比较、租户组合方案或尽职调查。范围与时间在项目开始时议定。</p></article>
-<article class="re-card"><h3>常年顾问</h3><p>适用于需要持续决策的情况，例如招商计划、门店拓展或资产组合检讨。我们持续跟进，随时就出现的问题提供意见。</p></article>
-<article class="re-card"><h3>外部高管</h3><p>在品牌落地、业务扭亏或交接期间，首席顾问可在约定期限内出任临时首席执行官、首席运营官或商务总监。</p></article>
-<article class="re-card"><h3>部分业绩挂钩安排</h3><p>部分代理或交易委托，可将部分费用与约定成果挂钩，例如租约签署或交易完成。</p></article>
+<h2 class="re-h2">按决策需要议定合作方式</h2>
+<p>我们会在开展工作前议定工作范围，并说明收费基础。</p>
 </div>
+<dl class="re-ways">
+<div class="re-ways-row"><dt>项目制</dt><dd>针对明确问题、产出清晰的项目，例如可行性研究、选址比较或租户组合方案。范围与时间在开始时议定。</dd></div>
+<div class="re-ways-row"><dt>常年顾问</dt><dd>适用于需要持续决策的情况，例如招商计划或门店拓展。</dd></div>
+<div class="re-ways-row"><dt>临时管理层</dt><dd>我们可在约定期限内派员出任临时首席执行官、首席运营官或商务总监。</dd></div>
+</dl>
 </div>
 </section>
-<section class="re-section-tint">
+<section class="re-sec re-sec-white">
 <div class="re-container">
 <p class="re-eyebrow">延伸阅读</p>
-<div class="re-grid-2">
-<a class="re-related" href="insights-anchor-layout.html"><span class="re-tag">行业洞察</span><span class="re-related-title">主力店需求如何影响商场设计</span><span class="re-more">阅读全文 <span class="re-arr" aria-hidden="true">→</span></span></a>
+<div class="re-art-list re-art-list-2">
+<a class="re-art re-art-compact" href="insights-anchor-layout.html"><span class="re-art-photo"><img src="../assets/insight-supermarket.jpg" alt="超市入口" loading="lazy" width="800" height="500"></span><span class="re-art-body"><span class="re-tag">行业洞察</span><span class="re-art-title">主力店需求如何影响商场设计</span><span class="re-more">阅读全文 <span class="re-arr" aria-hidden="true">→</span></span></span></a>
 </div>
 </div>
 </section>
-<section class="re-band">
-<div class="re-container re-band-inner">
+<section class="re-sec re-sec-grey re-invite">
+<div class="re-container re-invite-inner">
 <div>
-<h2 class="re-h2">欢迎与我们探讨您的项目。</h2>
-<p>Carey Wong 是您的首要联系人，会根据您的项目，为您安排与 Lloyd 或 Paul 的保密洽谈。</p>
+<h2 class="re-h2">联系我们</h2>
+<p>欢迎介绍您的地块、商场或品牌情况。我们会对所有咨询内容保密。</p>
 </div>
-<div class="re-band-actions">
-<a href="#wechat" class="re-btn re-btn-primary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> 微信联系</a>
-<a href="https://wa.me/60122580157" class="re-btn re-btn-onink"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> WhatsApp</a>
-<a href="contact.html" class="re-btn re-btn-onink">联系方式 <span class="re-arr" aria-hidden="true">→</span></a>
+<div class="re-invite-actions">
+<a href="contact.html" class="re-btn re-btn-primary">联系我们 <span class="re-arr" aria-hidden="true">→</span></a>
+<a href="#wechat" class="re-btn re-btn-ghost"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> 微信联系</a>
+<a href="https://wa.me/60122580157" class="re-btn re-btn-ghost"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> WhatsApp</a>
 </div>
 </div>
 </section>
@@ -125,8 +266,9 @@
 <a href="contact.html">联系我们</a>
 </div>
 <div class="re-foot-col">
-<p class="re-footer-h">办公室</p>
-<p>VO3-11-02, Designer Office<br>Lingkaran SV, Sunway Velocity<br>55100 Kuala Lumpur</p>
+<p class="re-footer-h">联系方式</p>
+<p><a href="mailto:inquiry@retailedge.my">inquiry@retailedge.my</a><br><a href="tel:+60122580157">+60 12-258 0157</a></p>
+<p class="re-foot-addr">VO3-11-02, Designer Office<br>Lingkaran SV, Sunway Velocity<br>55100 Kuala Lumpur</p>
 </div>
 </div>
 <div class="re-footer-rule"></div>
@@ -143,8 +285,7 @@
 <a href="#" class="re-wechat-close">关闭</a>
 <h2 id="wechat-title">微信联系</h2>
 <img src="../assets/wechat-qr.png" alt="Retail Edge 微信二维码" width="240" height="240">
-<p>打开微信，扫一扫即可添加好友。</p>
-<p>微信号：<strong>CareyWong1234</strong><button type="button" class="re-copy" data-copy="CareyWong1234">复制</button></p>
+<p>打开微信，扫一扫二维码即可联系我们。</p>
 </div>
 </div>
 <script src="../js/site.js"></script>
